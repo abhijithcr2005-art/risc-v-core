@@ -9,7 +9,7 @@ The workshop introduced the fundamentals of RISC-V architecture, instruction set
 This repository contains day-wise documentation, source code, selected screenshots, and implementation results from the workshop.
 
 Workshop Objectives
-
+ 
 - Understand the fundamentals of RISC-V architecture and ISA.
 - Explore the GNU Compiler Toolchain and RISC-V assembly.
 - Learn about Application Binary Interface (ABI).
