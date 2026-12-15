@@ -34,43 +34,38 @@ The workshop involved exposure to the following technologies and tools:
 Day-wise Workshop Documentation
 
 Day| Topics| Documentation
+```
 Day 1| Introduction to RISC-V ISA and GNU Compiler Toolchain| "Day 1" (Day-1/README.md)
 Day 2| Application Binary Interface (ABI) and Basic Verification| "Day 2" (Day-2/README.md)
 Day 3| Digital Logic Design Using TL-Verilog| "Day 3" (Day-3/README.md)
 Day 4| Building a Basic RISC-V Core| "Day 4" (Day-4/README.md)
 Day 5| Pipelining and RISC-V CPU Implementation| "Day 5" (Day-5/README.md)
-
+```
 Repository Structure
-
-RISC-V-MYTH-Plus-Workshop/
-│
+```text
+risc-v-core/
 ├── README.md
-│
 ├── Day-1/
 │   ├── README.md
 │   ├── code/
 │   └── images/
-│
 ├── Day-2/
 │   ├── README.md
 │   ├── code/
 │   └── images/
-│
 ├── Day-3/
 │   ├── README.md
 │   ├── code/
 │   └── images/
-│
 ├── Day-4/
 │   ├── README.md
 │   ├── code/
 │   └── images/
-│
 └── Day-5/
     ├── README.md
     ├── code/
     └── images/
-
+```
 Key Learning Outcomes
 
 Through this five-day workshop, I gained an understanding of:
