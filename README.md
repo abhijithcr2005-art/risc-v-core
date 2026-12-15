@@ -34,13 +34,31 @@ The workshop involved exposure to the following technologies and tools:
 Day-wise Workshop Documentation
 
 Day| Topics| Documentation
-```
-Day 1| Introduction to RISC-V ISA and GNU Compiler Toolchain| "Day 1" (Day-1/README.md)
-Day 2| Application Binary Interface (ABI) and Basic Verification| "Day 2" (Day-2/README.md)
-Day 3| Digital Logic Design Using TL-Verilog| "Day 3" (Day-3/README.md)
-Day 4| Building a Basic RISC-V Core| "Day 4" (Day-4/README.md)
-Day 5| Pipelining and RISC-V CPU Implementation| "Day 5" (Day-5/README.md)
-```
+
+Day 1| Introduction to RISC-V ISA and GNU Compiler Toolchain|
+![image alt](https://github.com/abhijithcr2005-art/risc-v-core/blob/e8ee56e26a1c34e3ccb4956f6bd4e86d3fc39834/Day-1/images/instructionset_arch.png)
+
+Day 2| Application Binary Interface (ABI) and Basic Verification|
+
+![image alt](https://github.com/abhijithcr2005-art/risc-v-core/blob/8b66bb071d13a43c2ec9be4c492587ef644aba9a/Day-2/images/abi_interface.png.png)
+Day 3| Digital Logic Design Using TL-Verilog|
+CALCULATOR
+![image alt](https://github.com/abhijithcr2005-art/risc-v-core/blob/e8ee56e26a1c34e3ccb4956f6bd4e86d3fc39834/Day-3/images/calculator_png.png)
+
+Day 4| Building a Basic RISC-V Core|
+
+DIAGRAM 
+![image alt](https://github.com/abhijithcr2005-art/risc-v-core/blob/e8ee56e26a1c34e3ccb4956f6bd4e86d3fc39834/Day-4/images/risc_v_singlecycle_diagram.png)
+
+WAVEFORM
+![image alt](https://github.com/abhijithcr2005-art/risc-v-core/blob/e8ee56e26a1c34e3ccb4956f6bd4e86d3fc39834/Day-4/images/risc_v_singlecycle_waveform.png)
+
+Day 5| Pipelining and RISC-V CPU Implementation|
+
+![image alt](https://github.com/abhijithcr2005-art/risc-v-core/blob/e8ee56e26a1c34e3ccb4956f6bd4e86d3fc39834/Day-5/images/Riscv_diagram.png)
+
+
+![image alt](https://github.com/abhijithcr2005-art/risc-v-core/blob/e8ee56e26a1c34e3ccb4956f6bd4e86d3fc39834/Day-5/images/riscv_waveform.png)
 Repository Structure
 ```text
 risc-v-core/
@@ -85,6 +103,7 @@ The RISC-V MYTH Plus Workshop provided an opportunity to explore processor archi
 The practical exercises helped connect theoretical concepts with hardware design, simulation, and processor implementation.
 
 Acknowledgement
-
+```
 KUNAL SINGH - Cofounder [VSD]
 STEEVE HOOVER - founder [REDWOOD EDA]
+```
